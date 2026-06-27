@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>A/B Testing for Threshold Decisions</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <h2>A/B Testing for Threshold Decisions</h2>
+
+    <form action="/predict" method="POST">
+
+        <label>Threshold A:</label>
+        <input type="number" name="thresholdA" step="0.01" value="0.50" required>
+        <br><br>
+
+        <label>Threshold B:</label>
+        <input type="number" name="thresholdB" step="0.01" value="0.70" required>
+        <br><br>
+
+        <input type="submit" value="Compare">
+
+    </form>
+
+</body>
+</html>
